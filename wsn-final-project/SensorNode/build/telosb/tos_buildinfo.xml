@@ -1,0 +1,8 @@
+<metrics>
+  <ram>26</ram>
+  <telosb-ram>26</telosb-ram>
+  <flash>18566</flash>
+  <telosb-flash>18566</telosb-flash>
+  <stack>624</stack>
+  <telosb-stack>624</telosb-stack>
+</metrics>
